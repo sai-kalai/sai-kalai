@@ -14,7 +14,7 @@ My main research interests lie in scientific computing:
 I am currently expanding my knowledge in:
 - **Infrastructure & DevOps:** Terraform / OpenTofu, GitHub Actions, Docker Compose by tinkering around with my homelab
 - **Embedded Systems:** Rust, Arduino, C++ for IoT and home automation
-- **Web Development** for communicating  and showcasing my work (checkout the [code](https://github.com/sai-kalai/bie-demo) and [live demo](https://p01--bie-demo--j7grwjv46v7r.code.run/) for my master's thesis)
+- **Web Development** for communicating  and showcasing my work (check out the [code](https://github.com/sai-kalai/bie-demo) and [live demo](https://p01--bie-demo--j7grwjv46v7r.code.run/) for my master's thesis)
 
 > I am curious about everything and I value understanding how things work under the hood as well as making them into useful tools.
 
@@ -23,7 +23,7 @@ I am currently expanding my knowledge in:
 |   Period    |             University              |                        Programm                         |
 | :---------: | :-----------------------------: | :-----------------------------------------------------: |
 | 2017 - 2023 | National University of Colombia |           Mechanical Engineering (grade 1.7)            |
-| 2024 - Jul  | Technical University of Munich  | MSc Computational Science and Engineering (grade 1.9)
+| 2024 - 2026  | Technical University of Munich  | MSc Computational Science and Engineering (grade 1.9)
 
 ## 🌍 Natural Languages
 
