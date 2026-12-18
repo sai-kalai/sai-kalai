@@ -16,15 +16,15 @@ My main research interests lie in scientific computing:
 - **High Performance Computing**: Parallel scientific algorithms, computer architecture, parallel paradigms (SIMD, threading, GPGPU, distributed memory)
 
 I am currently expanding my knowledge in:
-- **Infrastructure as Code:** Terraform / OpenTofu, by tinkering around with my homelab
+- **Infrastructure as Code:** Terraform / OpenTofu, by tinkering around with homelabbing
 - **Embedded Systems:** Rust, Arduino, C++ for IoT and home automation
-- **Web Development**: for communicating  and showcasing my work (check out the [code](https://github.com/sai-kalai/bie-demo) and [live demo](https://p01--bie-demo--j7grwjv46v7r.code.run/) for my master's thesis)
+- **Web Development**: For building cool applications (check out the [code](https://github.com/sai-kalai/bie-demo) and [live demo](https://p01--bie-demo--j7grwjv46v7r.code.run/) for my master's thesis)
 
 > I am curious about everything and I value understanding how things work under the hood as well as making them into useful tools.
 
 ## 🎓 **Education**
 
-|   Period    |           University            |                  Programm                  |
+|   Period    |           University            |                  Program                  |
 | :---------: | :-----------------------------: | :----------------------------------------: |
 | 2017 - 2023 | National University of Colombia |           Mechanical Engineering           |
 | 2024 - Jul  | Technical University of Munich  | MSc Computational Science and Engineering  |
