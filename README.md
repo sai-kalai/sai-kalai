@@ -4,7 +4,7 @@
 
 ## 🧑‍💻 About
 
-Pythonista, Julia enthusiast. Deeply curious and passionate about the intersection between
+Mechanical engineer turned computational scientist / software developer. Deeply curious about the intersection between
 computing, mathematics, and physics. I enjoy exploring how computational
 methods can be used to understand complex systems, solve scientific problems,
 and build useful tools. I am currently living in Munich after completing my
